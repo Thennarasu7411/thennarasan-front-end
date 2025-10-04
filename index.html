@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>thennarasu</title>
+</head>
+<style>
+    h1{
+        text-align: center;
+        color: darksalmon;
+    }
+    #the{
+      margin-left:30%;
+      margin-top:20px; 
+      background-color: darkkhaki;
+      border: 2px solid black;
+      color: white;
+      padding: 5px;
+    }
+    #poo{
+       margin-left:50%;
+       background-color: mediumblue;
+         border: 2px solid black;
+         color: white;
+         padding: 5px;
+    }
+    #btn{
+       margin-left: 40%;
+       margin-top:30px;
+       padding: 60px;
+       padding-bottom:8px ;
+       padding-top: 8px;
+       background-color: cornflowerblue;
+       color: white;
+       border: 0px solid black;
+    }
+    #ven{
+      width: 100%;
+      height:50px;
+      background-color: blue;
+      margin-top: 20px;
+      text-align: center;
+      font-size: 32px;
+      padding:30px;
+       }
+       #rap{
+        margin-left:50%;
+       background-color: mediumblue;
+         border: 2px solid black;
+         color: white;
+         padding: 5px;
+         margin-top: 30px;
+       }
+</style>
+<body>
+    <h1>CALCULATOR</h1>
+    <input type="text" id="rap" value="8 gm">
+    <br>
+    <input type="text" id="the">
+    <br>
+    <br>
+    <input type="text" id="poo" value="9.01">
+    <br>
+      <button id="btn" onclick="bay()">click</button>
+    <div id="ven">
+        
+
+    </div>
+  
+    <script>
+        function bay(){
+        let poor = Number(document.getElementById("the").value);
+        let loop =Number(document.getElementById("poo").value);
+        let lak =Number(poor%loop);
+        let ven = document.getElementById("ven")
+        ven.innerHTML = lak.toFixed(3)
+        }
+    </script>
+</body>
+</html>
